@@ -1,44 +1,72 @@
 [
   {
-    "title": "CyberPower Systems PowerPanel Business Edition (PPBE)",
-    "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to upload and execute arbitrary code. The following versions of CyberPower Systems PowerPanel Business Edition (PPBE) are affected: PowerPanel Business 4.12.4 (CVE-2026-120992, CVE-2026-123004) CVSS Vendor Equipment v3 9.1 CyberPower PowerPanel Business 2 Vulnerabilities Unrestricted Upload of File with Dangerous Type, Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') Backgroun",
-    "source": "CISA Cybersecurity Advisories",
-    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02",
-    "published": "Thu, 10 Dec 26 12:00:00 +0000"
+    "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+    "summary": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+    "published": "2026-12-16T08:29:14+00:00"
   },
   {
-    "title": "Siemens SENTRON 7KT PAC1261 Data Manager",
-    "summary": "View CSAF Summary SENTRON 7KT PAC1261 Data Manager is affected by CVE-2026-98432. The vulnerability is a use-after-free in the Linux kernel’s IPv4 TCP connection handling that could allow an unauthenticated remote attacker to cause memory corruption, a denial of service, or potentially execute arbitrary code. Siemens is preparing fixes and recommends mitigations for products where fixes are not or not yet available. The following versions of Siemens SENTRON 7KT PAC1261 Data Manager are affected:",
-    "source": "CISA Cybersecurity Advisories",
-    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11",
-    "published": "Tue, 15 Dec 26 12:00:00 +0000"
+    "title": "Insurance giant MetLife discloses breach of groups benefits portals",
+    "summary": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]",
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
+    "published": "2026-12-16T07:19:18+00:00"
   },
   {
-    "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-    "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119 ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability&nbsp; These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD",
-    "source": "CISA Cybersecurity Advisories",
-    "url": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-    "published": "Tue, 15 Dec 26 12:00:00 +0000"
+    "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
+    "summary": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper with an aim to render systems inoperable.",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
+    "published": "2026-12-16T07:14:09+00:00"
   },
   {
-    "title": "Siemens WIBU CodeMeter Runtime",
-    "summary": "View CSAF Summary WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released new versions for several of the affected products and recommends updating to the latest versions. The following versions of Siemens WIBU CodeMeter Runtime are affected: SIMATIC PCS neo V5.0 vers:all/* (CVE-2026-81572, CVE-2026-81573, CVE-2026-81574, CVE-2026-81",
-    "source": "CISA Cybersecurity Advisories",
-    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
-    "published": "Tue, 15 Dec 26 12:00:00 +0000"
+    "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
+    "summary": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database. Oracle fixed the flaw yesterday in its monthly security update, a",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
+    "published": "2026-12-16T06:26:32+00:00"
   },
   {
-    "title": "Siemens COMOS",
-    "summary": "View CSAF Summary COMOS is affected by multiple heap-based buffer overflows in the third-party component PDFium. An attacker could exploit these vulnerabilities to achieve arbitrary code execution by tricking a user into importing or opening a crafted PDF file. Siemens has released a new version for COMOS and recommends to update to the latest version. The following versions of Siemens COMOS are affected: COMOS vers:intdot/&lt;10.6.2 (CVE-2026-2648, CVE-2026-4455, CVE-2026-6305, CVE-2026-6306, C",
-    "source": "CISA Cybersecurity Advisories",
-    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07",
-    "published": "Tue, 15 Dec 26 12:00:00 +0000"
+    "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active ",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+    "published": "2026-12-16T05:46:48+00:00"
   },
   {
-    "title": "Siemens Polarion",
-    "summary": "View CSAF Summary Polarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary code. Siemens has released a new version for Polarion V2506 and recommends to update to the latest version. The following versions of Siemens Polarion are affected: Polarion V2506 vers:intdot/&lt;2506.2610, vers:intdot/&lt;2506.2512 (CVE-2026-33860, CVE-2026-103861, CVE-2026-103862, CVE-2026-33859, CVE-2026-33861) CVSS Vendor Equ",
-    "source": "CISA Cybersecurity Advisories",
-    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
-    "published": "Tue, 15 Dec 26 12:00:00 +0000"
+    "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+    "summary": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]",
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+    "published": "2026-12-15T20:53:52+00:00"
+  },
+  {
+    "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+    "summary": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]",
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+    "published": "2026-12-15T20:00:03+00:00"
+  },
+  {
+    "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+    "summary": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs. The malicious commits made to the repository \"plant credential-harvestin",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+    "published": "2026-12-15T16:22:43+00:00"
+  },
+  {
+    "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+    "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
+    "published": "2026-12-15T16:18:25+00:00"
+  },
+  {
+    "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
+    "summary": "Signatures generated by unidentified signing software carried a hidden pattern that allowed researchers to work out 678 Bitcoin Taproot private keys, according to a study dated late last week. Those keys held about 102.83 BTC in August, and",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
+    "published": "2026-12-15T16:10:25+00:00"
   }
 ]
