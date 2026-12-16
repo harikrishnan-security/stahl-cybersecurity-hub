@@ -1,9 +1,9 @@
 [
   {
-    "title": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
-    "summary": "Update December 14, 2026: CISA has updated this Alert to include new guidance from Microsoft on the exploitation of these vulnerabilities and steps to take if compromised.&nbsp; Update December 11, 2026 : CISA has updated this Alert to include CVE-2026-105519 and reflect its addition to the Known Exploited Vulnerabilities (KEV) Catalog on Dec. 10, 2026. Purpose CISA strongly urges organizations to patch critical vulnerabilities affecting ASP.NET on Microsoft .NET Framework hosted on Internet Inf",
+    "title": "Mindray TE5, TE7, TE7 Max Ultrasound Machines",
+    "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to utilize an insecure update mechanism, obtain sensitive information, and use hard-coded credentials. The following versions of Mindray TE5, TE7, TE7 Max Ultrasound Machines are affected: TE7 Max &lt;=5.9.0, &gt;=5.0.0|&lt;=5.9.0 (CVE-2026-130827, CVE-2026-130825, CVE-2026-130826) TE5 &lt;=5.9.0, &gt;=5.0.0|&lt;=5.9.0 (CVE-2026-130827, CVE-2026-130825, CVE-2026-130826) TE7 &lt;=5.9.0, &gt;=5.0.0|&lt;=5.9.",
     "source": "CISA Cybersecurity Advisories",
-    "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
+    "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01",
     "published": "Thu, 10 Dec 26 12:00:00 +0000"
   },
   {
