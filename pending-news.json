@@ -1,0 +1,272 @@
+[
+  {
+    "title": "Siemens Polarion",
+    "summary": "View CSAF Summary Polarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary code. Siemens has released a new version for Polarion V2506 and recommends to update to the latest version. The following versions of Siemens Polarion are affected: Polarion V2506 vers:intdot/&lt;2506.2610, vers:intdot/&lt;2506.2512 (CVE-2026-33860, CVE-2026-103861, CVE-2026-103862, CVE-2026-33859, CVE-2026-33861) CVSS Vendor Equ",
+    "source": "CISA Cybersecurity Advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
+    "published": "Tue, 15 Dec 26 12:00:00 +0000",
+    "collected_at": "2026-12-16T07:56:14.905067+00:00",
+    "status": "pending"
+  },
+  {
+    "title": "Siemens COMOS",
+    "summary": "View CSAF Summary COMOS is affected by multiple heap-based buffer overflows in the third-party component PDFium. An attacker could exploit these vulnerabilities to achieve arbitrary code execution by tricking a user into importing or opening a crafted PDF file. Siemens has released a new version for COMOS and recommends to update to the latest version. The following versions of Siemens COMOS are affected: COMOS vers:intdot/&lt;10.6.2 (CVE-2026-2648, CVE-2026-4455, CVE-2026-6305, CVE-2026-6306, C",
+    "source": "CISA Cybersecurity Advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07",
+    "published": "Tue, 15 Dec 26 12:00:00 +0000",
+    "collected_at": "2026-12-16T07:56:14.905529+00:00",
+    "status": "pending"
+  },
+  {
+    "title": "Siemens WIBU CodeMeter Runtime",
+    "summary": "View CSAF Summary WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released new versions for several of the affected products and recommends updating to the latest versions. The following versions of Siemens WIBU CodeMeter Runtime are affected: SIMATIC PCS neo V5.0 vers:all/* (CVE-2026-81572, CVE-2026-81573, CVE-2026-81574, CVE-2026-81",
+    "source": "CISA Cybersecurity Advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
+    "published": "Tue, 15 Dec 26 12:00:00 +0000",
+    "collected_at": "2026-12-16T07:56:14.906554+00:00",
+    "status": "pending"
+  },
+  {
+    "title": "Schneider Electric PowerLogic Engineering Suite",
+    "summary": "View CSAF Summary Schneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control devices, providing a unified environment for configuration, integration, testing and maintenance Failure to apply the remediations provided below may risk exposure of sensitive data, which could result in unauthorized access to or modification of application data",
+    "source": "CISA Cybersecurity Advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
+    "published": "Tue, 15 Dec 26 12:00:00 +0000",
+    "collected_at": "2026-12-16T07:56:14.906884+00:00",
+    "status": "pending"
+  },
+  {
+    "title": "Siemens SENTRON 7KT PAC1261 Data Manager",
+    "summary": "View CSAF Summary SENTRON 7KT PAC1261 Data Manager is affected by CVE-2026-98432. The vulnerability is a use-after-free in the Linux kernel’s IPv4 TCP connection handling that could allow an unauthenticated remote attacker to cause memory corruption, a denial of service, or potentially execute arbitrary code. Siemens is preparing fixes and recommends mitigations for products where fixes are not or not yet available. The following versions of Siemens SENTRON 7KT PAC1261 Data Manager are affected:",
+    "source": "CISA Cybersecurity Advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11",
+    "published": "Tue, 15 Dec 26 12:00:00 +0000",
+    "collected_at": "2026-12-16T07:56:14.907188+00:00",
+    "status": "pending"
+  },
+  {
+    "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+    "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119 ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability&nbsp; These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD",
+    "source": "CISA Cybersecurity Advisories",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+    "published": "Tue, 15 Dec 26 12:00:00 +0000",
+    "collected_at": "2026-12-16T07:56:14.907281+00:00",
+    "status": "pending"
+  },
+  {
+    "title": "Siemens SIMATIC S7 PLCs Web Server",
+    "summary": "View CSAF Summary SIMATIC S7-1500 devices contain multiple vulnerabilities in the integrated web server that could allow remote attackers to retain unauthorized access through active sessions or perform unintended PLC variable writes through cross-site request forgery. Successful exploitation could compromise the confidentiality, integrity, and availability of affected devices. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemen",
+    "source": "CISA Cybersecurity Advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
+    "published": "Tue, 15 Dec 26 12:00:00 +0000",
+    "collected_at": "2026-12-16T07:56:14.948321+00:00",
+    "status": "pending"
+  },
+  {
+    "title": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
+    "summary": "View CSAF Summary Schneider Electric is aware of a critical vulnerability CVE-2026-127148, part of the PLC2Shell research project, affecting the CODESYS Control runtime and affecting multiple Schneider Electric products. Failure to apply mitigations provided below may risk unauthenticated remote code execution which could result in disruption of normal system operations and compromise of the affected systems. Schneider Electric has identified potentially affected products and is providing remedi",
+    "source": "CISA Cybersecurity Advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04",
+    "published": "Tue, 15 Dec 26 12:00:00 +0000",
+    "collected_at": "2026-12-16T07:56:14.949110+00:00",
+    "status": "pending"
+  },
+  {
+    "title": "Schneider Electric Google Brotli Decoder",
+    "summary": "View CSAF Summary Schneider Electric is aware of a critical vulnerability, commonly referred to as Node2Shell, Brotli2Shell, HTTP2Shell, or Broccoli2Shell, affecting the Google Brotli decompression library. This vulnerability impacts several third-party software components, including Node.js and Microsoft .NET, used in Schneider Electric products. Successful exploitation of this vulnerability could allow an unauthenticated attacker to cause a denial of service, disclose sensitive information, or",
+    "source": "CISA Cybersecurity Advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
+    "published": "Tue, 15 Dec 26 12:00:00 +0000",
+    "collected_at": "2026-12-16T07:56:14.949956+00:00",
+    "status": "pending"
+  },
+  {
+    "title": "Siemens SCALANCE LPE9403 and LPE9423",
+    "summary": "View CSAF Summary SCALANCE LPE9403 and LPE9423 with Firmware ≤ V5.0 contain memory corruption vulnerabilities. This could allow an unauthenticated attacker with adjacent network access to cause a denial-of-service condition. Siemens recommends mitigations for products where fixes are not or not yet available. The following versions of Siemens SCALANCE LPE9403 and LPE9423 are affected: SCALANCE LPE9403 (6GK5998-3GS00-2AC2) vers:all/* (CVE-2026-101197, CVE-2026-101198) SCALANCE LPE9423 (6GK5998-3G",
+    "source": "CISA Cybersecurity Advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10",
+    "published": "Tue, 15 Dec 26 12:00:00 +0000",
+    "collected_at": "2026-12-16T07:56:14.950319+00:00",
+    "status": "pending"
+  },
+  {
+    "title": "Siemens debsbom",
+    "summary": "View CSAF Summary debsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source packages. Siemens has released a new version for debsbom and recommends to update to the latest version. The following versions of Siemens debsbom are affected: debsbom vers:intdot/&lt;0.11.0 (CVE-2026-137897) CVSS Vendor Equipm",
+    "source": "CISA Cybersecurity Advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
+    "published": "Tue, 15 Dec 26 12:00:00 +0000",
+    "collected_at": "2026-12-16T07:56:14.950531+00:00",
+    "status": "pending"
+  },
+  {
+    "title": "Siemens Tecnomatix Plant Simulation",
+    "summary": "View CSAF Summary Siemens Tecnomatix Plant Simulation contains two file parsing vulnerabilities that could be triggered when the application reads files in the SPP format. If a user is tricked into opening a malicious file, this could cause the application to crash or lead to arbitrary code execution. Siemens has released new versions for the affected products and recommends to update to the latest versions. The following versions of Siemens Tecnomatix Plant Simulation are affected: Tecnomatix P",
+    "source": "CISA Cybersecurity Advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
+    "published": "Tue, 15 Dec 26 12:00:00 +0000",
+    "collected_at": "2026-12-16T07:56:14.950794+00:00",
+    "status": "pending"
+  },
+  {
+    "title": "Siemens Building X Access for Android/iOS",
+    "summary": "View CSAF Summary Building X Access app contains multiple vulnerabilities related to handling of OAuth authorization. These vulnerabilities could allow attackers to obtain access tokens and potentially gain unauthorized access to affected application functionality and data. Siemens has released new versions for the affected products and recommends to update to the latest versions. The following versions of Siemens Building X Access for Android/iOS are affected: Building X Access for Android vers",
+    "source": "CISA Cybersecurity Advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06",
+    "published": "Tue, 15 Dec 26 12:00:00 +0000",
+    "collected_at": "2026-12-16T07:56:14.951031+00:00",
+    "status": "pending"
+  },
+  {
+    "title": "Advance Care IP Nurse Call System",
+    "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated remote attacker to modify the device settings. The following versions of Advance Care IP Nurse Call System are affected: IP Nurse Call System (web management interface) vers:all/* (CVE-2026-146700) CVSS Vendor Equipment v3 5.3 Advance Care IP Nurse Call System (web management interface) 1 Vulnerability Missing Authorization Background Critical Infrastructure Sectors: Healthcare and Public Health Countr",
+    "source": "CISA Cybersecurity Advisories",
+    "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01",
+    "published": "Tue, 15 Dec 26 12:00:00 +0000",
+    "collected_at": "2026-12-16T07:56:14.951187+00:00",
+    "status": "pending"
+  },
+  {
+    "title": "Siemens SIMATIC S7 PLCs Web Server",
+    "summary": "View CSAF Summary SIMATIC S7-1500 devices contain two HTTP request smuggling vulnerabilities in the integrated web server that could allow an unauthenticated remote attacker to cause HTTP request desynchronization when the affected devices are deployed behind an intermediate HTTP proxy. This could potentially compromise the confidentiality and integrity of affected systems. Deployments where the web server is accessed directly without an intermediate HTTP proxy are not affected. Siemens has rele",
+    "source": "CISA Cybersecurity Advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14",
+    "published": "Tue, 15 Dec 26 12:00:00 +0000",
+    "collected_at": "2026-12-16T07:56:14.957802+00:00",
+    "status": "pending"
+  },
+  {
+    "title": "Siemens Private Mendix Platform",
+    "summary": "View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked as CVE-2026-114938). The vulnerability is a heap-based out-of-bounds write that could allow a remote, unauthenticated attacker to cause memory corruption and potentially execute arbitrary code. The following versions of Siemens Private Mendix Platform are affec",
+    "source": "CISA Cybersecurity Advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09",
+    "published": "Tue, 15 Dec 26 12:00:00 +0000",
+    "collected_at": "2026-12-16T07:56:14.958127+00:00",
+    "status": "pending"
+  },
+  {
+    "title": "Siemens SIMATIC S7-1500",
+    "summary": "View CSAF Summary SIMATIC S7-1500 devices contain two vulnerabilities in PUT/GET and BRCV SFB that could allow an unauthenticated remote attacker to disclose unintended memory contents or cause a denial-of-service condition, potentially compromising the confidentiality and availability of affected devices. Siemens has released new firmware versions for affected products and recommends updating to the latest versions. Siemens is preparing further fixes and recommends specific mitigations for prod",
+    "source": "CISA Cybersecurity Advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15",
+    "published": "Tue, 15 Dec 26 12:00:00 +0000",
+    "collected_at": "2026-12-16T07:56:14.966777+00:00",
+    "status": "pending"
+  },
+  {
+    "title": "Siemens SICAM FCM Configurator",
+    "summary": "View CSAF Summary SICAM FCM Configurator contains a Directory Path Traversal Vulnerability that allows an attacker to overwrite local files, which can lead to arbitrary code execution. Siemens is preparing fixes and recommends mitigations for products where fixes are not or not yet available. The following versions of Siemens SICAM FCM Configurator are affected: SICAM FCM Configurator vers:all/* (CVE-2026-121879) CVSS Vendor Equipment v3 9.8 Siemens SICAM FCM Configurator 1 Vulnerability Relativ",
+    "source": "CISA Cybersecurity Advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12",
+    "published": "Tue, 15 Dec 26 12:00:00 +0000",
+    "collected_at": "2026-12-16T07:56:14.967062+00:00",
+    "status": "pending"
+  },
+  {
+    "title": "CISA Malcolm",
+    "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to access unauthorized information, obtain credentials, and cause a denial-of-service condition. The following versions of CISA Malcolm are affected: Malcolm &lt;=26.09.0 (CVE-2026-140285, CVE-2026-140286, CVE-2026-140287, CVE-2026-140288, CVE-2026-140296, CVE-2026-140305, CVE-2026-140308, CVE-2026-140309, CVE-2026-140310, CVE-2026-140311) CVSS Vendor Equipment v3 8.7 CISA Malcolm 9 Vulnerabilities Use of ",
+    "source": "CISA Cybersecurity Advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-01",
+    "published": "Tue, 15 Dec 26 12:00:00 +0000",
+    "collected_at": "2026-12-16T07:56:14.967919+00:00",
+    "status": "pending"
+  },
+  {
+    "title": "Mitsubishi Electric GX Works3",
+    "summary": "View CSAF Summary A security bypass vulnerability exists in the Block Password function of GX Works3. Successful exploitation of this vulnerability could allow a local attacker to bypass Block Password authentication by directly opening the control program information stored in GX Works3 project files, and then view, tamper with, destroy, or delete protected the protected control programs information. The following versions of Mitsubishi Electric GX Works3 are affected: Mitsubishi Electric GX Wo",
+    "source": "CISA Cybersecurity Advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02",
+    "published": "Tue, 15 Dec 26 12:00:00 +0000",
+    "collected_at": "2026-12-16T07:56:14.968175+00:00",
+    "status": "pending"
+  },
+  {
+    "title": "G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities",
+    "summary": "This joint statement from the Cybersecurity and Infrastructure Security Agency (CISA) and Group of Seven (G7) Cybersecurity Working Group partners recognizes the important role small and medium enterprises (SMEs) play in national economies, employment, and global supply chains. Cyber incidents affecting SMEs can disrupt business operations, harm economic stability, and reduce organizational resilience. SMEs face increasing cyber threats while navigating resource constraints, limited cybersecurit",
+    "source": "CISA Cybersecurity Advisories",
+    "url": "https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises",
+    "published": "Mon, 14 Dec 26 12:00:00 +0000",
+    "collected_at": "2026-12-16T07:56:14.968248+00:00",
+    "status": "pending"
+  },
+  {
+    "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+    "summary": "CISA has added one new vulnerability to its&nbsp; Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-140097 &nbsp;Vite Improper Encoding or Escaping of Output Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for F",
+    "source": "CISA Cybersecurity Advisories",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
+    "published": "Fri, 11 Dec 26 12:00:00 +0000",
+    "collected_at": "2026-12-16T07:56:14.968329+00:00",
+    "status": "pending"
+  },
+  {
+    "title": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
+    "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to cause a denial-of-service condition. The following versions of Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition are affected: AWS Injector (Kinesis / DynamoDB) &gt;=4.0.17|&lt;=4.0.36, &gt;=5.0.0|&lt;=5.0.4 (CVE-2026-129747, CVE-2026-134908, CVE-2026-129747, CVE-2026-134908) Azure Injector (IoT Hub / IoT Central / IoT Edge Hub / Event Hub) &gt;=4.0.17|&lt;=4.0.36, &gt;=5.",
+    "source": "CISA Cybersecurity Advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01",
+    "published": "Thu, 10 Dec 26 12:00:00 +0000",
+    "collected_at": "2026-12-16T07:56:14.969049+00:00",
+    "status": "pending"
+  },
+  {
+    "title": "Systerel S2OPC",
+    "summary": "View CSAF Summary Successful exploitation of this vulnerability may allow an attacker to forge a discovery entry. The following versions of Systerel S2OPC are affected: S2OPC &gt;=1.0.0|&lt;1.7.4 (CVE-2026-142466) CVSS Vendor Equipment v3 6.5 Systerel S2OPC 1 Vulnerability Missing Authentication for Critical Function Background Critical Infrastructure Sectors: Critical Manufacturing, Energy, Transportation Systems Countries/Areas Deployed: Europe, North America Company Headquarters Location: Fra",
+    "source": "CISA Cybersecurity Advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06",
+    "published": "Thu, 10 Dec 26 12:00:00 +0000",
+    "collected_at": "2026-12-16T07:56:14.969210+00:00",
+    "status": "pending"
+  },
+  {
+    "title": "Sunhillo Sureline",
+    "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could result in unauthenticated access, execution of arbitrary commands, and data exfiltration on the target device. The following versions of Sunhillo Sureline are affected: Sureline &lt;9.1.5 (CVE-2026-105819, CVE-2026-112350, CVE-2026-112351, CVE-2026-112352, CVE-2026-119676, CVE-2026-91031) CVSS Vendor Equipment v3 9.8 Sunhillo Sureline 5 Vulnerabilities Use of Hard-coded Credentials, Improper Limitation of a Pathname to a Re",
+    "source": "CISA Cybersecurity Advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05",
+    "published": "Thu, 10 Dec 26 12:00:00 +0000",
+    "collected_at": "2026-12-16T07:56:14.969749+00:00",
+    "status": "pending"
+  },
+  {
+    "title": "Dynon SkyView HDX EFIS",
+    "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute unauthorized commands, which would impact the confidentiality, integrity, and availability of the product. The following versions of Dynon SkyView HDX EFIS are affected: SkyView HDX SV-HDX1100 &lt;=16.7.2.12073 (CVE-2026-126927, CVE-2026-126928, CVE-2026-126929, CVE-2026-126930) SkyView HDX SV-HDX800 &lt;=16.7.2.12073 (CVE-2026-126927, CVE-2026-126928, CVE-2026-126929, CVE-2026-126930) CVSS Vend",
+    "source": "CISA Cybersecurity Advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03",
+    "published": "Thu, 10 Dec 26 12:00:00 +0000",
+    "collected_at": "2026-12-16T07:56:14.970197+00:00",
+    "status": "pending"
+  },
+  {
+    "title": "Sungrow Logger1000A",
+    "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow for an attacker to execute arbitrary code, gain unauthorized access to privileged accounts, or access hard-coded credentials. The following versions of Sungrow Logger1000A are affected: Logger1000A CVSS Vendor Equipment v3 9.9 Sungrow Logger1000A 4 Vulnerabilities Use of Hard-coded Credentials, Hidden Functionality, Improper Verification of Cryptographic Signature, Use of Hard-coded Cryptographic Key Background Critic",
+    "source": "CISA Cybersecurity Advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04",
+    "published": "Thu, 10 Dec 26 12:00:00 +0000",
+    "collected_at": "2026-12-16T07:56:14.970463+00:00",
+    "status": "pending"
+  },
+  {
+    "title": "CyberPower Systems PowerPanel Business Edition (PPBE)",
+    "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to upload and execute arbitrary code. The following versions of CyberPower Systems PowerPanel Business Edition (PPBE) are affected: PowerPanel Business 4.12.4 (CVE-2026-120992, CVE-2026-123004) CVSS Vendor Equipment v3 9.1 CyberPower PowerPanel Business 2 Vulnerabilities Unrestricted Upload of File with Dangerous Type, Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') Backgroun",
+    "source": "CISA Cybersecurity Advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02",
+    "published": "Thu, 10 Dec 26 12:00:00 +0000",
+    "collected_at": "2026-12-16T07:56:14.970686+00:00",
+    "status": "pending"
+  },
+  {
+    "title": "Mindray TE5, TE7, TE7 Max Ultrasound Machines",
+    "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to utilize an insecure update mechanism, obtain sensitive information, and use hard-coded credentials. The following versions of Mindray TE5, TE7, TE7 Max Ultrasound Machines are affected: TE7 Max &lt;=5.9.0, &gt;=5.0.0|&lt;=5.9.0 (CVE-2026-130827, CVE-2026-130825, CVE-2026-130826) TE5 &lt;=5.9.0, &gt;=5.0.0|&lt;=5.9.0 (CVE-2026-130827, CVE-2026-130825, CVE-2026-130826) TE7 &lt;=5.9.0, &gt;=5.0.0|&lt;=5.9.",
+    "source": "CISA Cybersecurity Advisories",
+    "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01",
+    "published": "Thu, 10 Dec 26 12:00:00 +0000",
+    "collected_at": "2026-12-16T07:56:14.971145+00:00",
+    "status": "pending"
+  },
+  {
+    "title": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
+    "summary": "Update December 14, 2026: CISA has updated this Alert to include new guidance from Microsoft on the exploitation of these vulnerabilities and steps to take if compromised.&nbsp; Update December 11, 2026 : CISA has updated this Alert to include CVE-2026-105519 and reflect its addition to the Known Exploited Vulnerabilities (KEV) Catalog on Dec. 10, 2026. Purpose CISA strongly urges organizations to patch critical vulnerabilities affecting ASP.NET on Microsoft .NET Framework hosted on Internet Inf",
+    "source": "CISA Cybersecurity Advisories",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
+    "published": "Thu, 10 Dec 26 12:00:00 +0000",
+    "collected_at": "2026-12-16T07:56:14.971364+00:00",
+    "status": "pending"
+  }
+]
