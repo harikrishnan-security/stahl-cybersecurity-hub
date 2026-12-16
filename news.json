@@ -1,9 +1,9 @@
 [
   {
-    "title": "Mindray TE5, TE7, TE7 Max Ultrasound Machines",
-    "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to utilize an insecure update mechanism, obtain sensitive information, and use hard-coded credentials. The following versions of Mindray TE5, TE7, TE7 Max Ultrasound Machines are affected: TE7 Max &lt;=5.9.0, &gt;=5.0.0|&lt;=5.9.0 (CVE-2026-130827, CVE-2026-130825, CVE-2026-130826) TE5 &lt;=5.9.0, &gt;=5.0.0|&lt;=5.9.0 (CVE-2026-130827, CVE-2026-130825, CVE-2026-130826) TE7 &lt;=5.9.0, &gt;=5.0.0|&lt;=5.9.",
+    "title": "CyberPower Systems PowerPanel Business Edition (PPBE)",
+    "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to upload and execute arbitrary code. The following versions of CyberPower Systems PowerPanel Business Edition (PPBE) are affected: PowerPanel Business 4.12.4 (CVE-2026-120992, CVE-2026-123004) CVSS Vendor Equipment v3 9.1 CyberPower PowerPanel Business 2 Vulnerabilities Unrestricted Upload of File with Dangerous Type, Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') Backgroun",
     "source": "CISA Cybersecurity Advisories",
-    "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02",
     "published": "Thu, 10 Dec 26 12:00:00 +0000"
   },
   {
