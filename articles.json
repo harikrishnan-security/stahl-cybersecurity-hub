@@ -1,6 +1,12 @@
 [
   {
     "category": "Awareness",
+    "title": "Security Awareness WhatsApp",
+    "summary": "Recently, our Global Information Security Team investigated a suspicious file shared through WhatsApp.\nThe message appeared to come from a familiar business contact and asked the recipient to forward an attachment to the company's finance manager for verification and open it on a computer.\nThe file was downloaded and opened, triggering a security alert. Further investigation identified malware-related activity.",
+    "pdf": "articles/1797482009463-security-awareness-whatsapp.pdf"
+  },
+  {
+    "category": "Awareness",
     "title": "Phising Awarness",
     "summary": "Learn how to identify suspicious emails, links, and attachments.",
     "pdf": "articles/1797405798578-phising-awarness.pdf"
