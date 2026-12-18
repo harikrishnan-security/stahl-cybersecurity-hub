@@ -1,59 +1,75 @@
 #!/usr/bin/env python3
-"""Daily public cybersecurity RSS headline aggregator. Only public headlines, no full-text republication."""
-import json, re, html, calendar
-from pathlib import Path
+"""Fetch public RSS headlines, merge with previous news.json, keep newest 300."""
+import json
+import re
+import urllib.request
+import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
-from urllib.parse import urlparse, urlunparse
-import feedparser
+from email.utils import parsedate_to_datetime
+from html import unescape
+from pathlib import Path
 
-FEEDS = {
-    'The Hacker News': ('https://thehackernews.com/feeds/posts/default?alt=rss', {'thehackernews.com'}),
-    'BleepingComputer': ('https://www.bleepingcomputer.com/feed/', {'bleepingcomputer.com'}),
-    'CISA': ('https://www.cisa.gov/cybersecurity-advisories/all.xml', {'cisa.gov'}),
-}
-OUT=Path('news.json')
+FEEDS = [
+    ('The Hacker News', 'https://feeds.feedburner.com/TheHackersNews'),
+    ('BleepingComputer', 'https://www.bleepingcomputer.com/feed/'),
+    ('CISA Cybersecurity Advisories', 'https://www.cisa.gov/cybersecurity-advisories/all.xml'),
+]
+OUTPUT = Path(__file__).resolve().parents[1] / 'news.json'
+LIMIT = 300
 
-def text(value, limit):
-    return re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]*>', ' ', str(value or '')))).strip()[:limit]
+def clean(s):
+    return re.sub(r'\s+', ' ', unescape(re.sub(r'<[^>]+>', ' ', s or ''))).strip()
 
-def valid_link(url, domains):
-    p=urlparse(url.strip())
-    host=(p.hostname or '').lower()
-    if p.scheme not in ('http','https') or not any(host==d or host=='www.'+d for d in domains):return None
-    return urlunparse(('https',p.netloc,p.path,p.params,p.query,''))
+def timestamp(s):
+    try:
+        d = parsedate_to_datetime(s)
+    except (ValueError, TypeError):
+        try:
+            d = datetime.fromisoformat((s or '').replace('Z', '+00:00'))
+        except ValueError:
+            return datetime.min.replace(tzinfo=timezone.utc)
+    return d.replace(tzinfo=timezone.utc) if d.tzinfo is None else d.astimezone(timezone.utc)
+
+def fetch(source, url):
+    req = urllib.request.Request(url, headers={'User-Agent': 'STAHL-Cybersecurity-News/1.0 (public RSS reader)'})
+    with urllib.request.urlopen(req, timeout=25) as response:
+        root = ET.fromstring(response.read())
+    items = []
+    for entry in root.findall('.//item'):
+        title = clean(entry.findtext('title'))
+        link = (entry.findtext('link') or '').strip()
+        summary = clean(entry.findtext('description'))[:450]
+        date = entry.findtext('pubDate') or ''
+        if title and link.startswith(('https://', 'http://')):
+            items.append(dict(title=title, summary=summary, source=source, url=link,
+                              published=timestamp(date).isoformat() if date else ''))
+    return items
 
 def main():
-    found=[]; successful=0
-    for source,(url,domains) in FEEDS.items():
+    try:
+        old = json.loads(OUTPUT.read_text(encoding='utf-8')) if OUTPUT.exists() else []
+        if not isinstance(old, list):
+            old = []
+    except (ValueError, OSError):
+        old = []
+    fresh = []
+    for source, url in FEEDS:
         try:
-            feed=feedparser.parse(url,request_headers={'User-Agent':'STAHL-Cybersecurity-News-Reader/1.0'})
-            if not feed.entries:
-                print(source,'returned no entries');continue
-            successful+=1
-            for entry in feed.entries[:18]:
-                link=valid_link(entry.get('link',''),domains)
-                title=text(entry.get('title',''),180)
-                if not link or not title:continue
-                stamp=entry.get('published_parsed') or entry.get('updated_parsed')
-                dt=datetime.fromtimestamp(calendar.timegm(stamp),timezone.utc) if stamp else datetime.now(timezone.utc)
-                found.append({'title':title,'summary':text(entry.get('summary',''),240),'source':source,'url':link,'published':dt.isoformat()})
-            print(source,'items:',len(feed.entries))
-        except Exception as e:print(source,'failed:',e)
-    if successful==0:
-        print('No feeds succeeded; preserving previous news.json');return
-    # Preserve previous valid headlines when a provider is temporarily unavailable.
-    if OUT.exists():
-        try:
-            old=json.loads(OUT.read_text(encoding='utf-8'))
-            if isinstance(old,list):
-                for a in old:
-                    if isinstance(a,dict) and a.get('source') in FEEDS and valid_link(a.get('url',''),FEEDS[a['source']][1]):found.append(a)
-        except (ValueError,OSError):pass
-    unique={}
-    for a in found:
-        if a['url'] not in unique:unique[a['url']]=a
-    items=sorted(unique.values(),key=lambda x:x.get('published',''),reverse=True)[:10]
-    OUT.write_text(json.dumps(items,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
-    print('Saved',len(items),'headlines')
+            entries = fetch(source, url)
+            print(f'{source}: {len(entries)} headlines')
+            fresh.extend(entries)
+        except Exception as exc:
+            print(f'WARNING {source}: {exc}')
+    if not fresh:
+        print('No feeds succeeded; preserving existing news.json')
+        return
+    merged = {}
+    for item in old + fresh:
+        if isinstance(item, dict) and item.get('url'):
+            merged[item['url'].strip().rstrip('/')] = item
+    result = sorted(merged.values(), key=lambda x: timestamp(x.get('published')), reverse=True)[:LIMIT]
+    OUTPUT.write_text(json.dumps(result, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
+    print(f'Saved {len(result)} unique headlines')
 
-if __name__=='__main__':main()
+if __name__ == '__main__':
+    main()
