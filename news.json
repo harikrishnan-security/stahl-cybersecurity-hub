@@ -1,5 +1,26 @@
 [
   {
+    "title": "FreshBooks takes accounting platform offline after security threat",
+    "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+    "published": "2026-12-18T21:11:31+00:00"
+  },
+  {
+    "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+    "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+    "published": "2026-12-18T20:12:09+00:00"
+  },
+  {
+    "title": "Side-channel attack could leak 1Password vault data to any site",
+    "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+    "published": "2026-12-18T19:54:51+00:00"
+  },
+  {
     "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
     "summary": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually maps an embedded Rust agent into memory,\" Elastic Security Labs researchers Daniel Stepanic and Jia",
     "source": "The Hacker News",
@@ -26,6 +47,13 @@
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
     "published": "2026-12-18T12:02:23+00:00"
+  },
+  {
+    "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+    "summary": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability CVE-2026-146859 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-146868 Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability CVE-2026-146879 Mitel MiCollab Use of Hard-coded Credentials Vulnerability CVE-2026-1",
+    "source": "CISA Cybersecurity Advisories",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+    "published": "2026-12-18T12:00:00+00:00"
   },
   {
     "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
